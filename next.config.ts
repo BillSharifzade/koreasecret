@@ -10,7 +10,8 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   reactStrictMode: true,
   images: { unoptimized: true },
-  experimental: { globalNotFound: true }
+  // keep `next dev` from writing scaffold notes into the repo
+  agentRules: false
 };
 
 export default nextConfig;
